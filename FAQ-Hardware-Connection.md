@@ -5,3 +5,6 @@ Included with your Nextion screen you find the connection cable for the screen. 
 * Connect the RX (Blue) lead to the TX on your device
 * Connect the GND (Black) lead to the GND of your device
 * Connect the 5V (Red) lead to the 5V of your device (minimal voltage should be 5V for a proper working)
+
+You can use a USB-to-TTL adapter (they are cheap: 1 to 2 US$) to connect the Nextion device to your Raspberry or Computer.
+Be sure its supporting UART / CH340(H) for a proper working.
