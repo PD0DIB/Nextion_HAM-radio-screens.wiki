@@ -38,7 +38,7 @@ Then on the command line, execute the next lines:
   * sudo service mmdvmhost stop
   * sudo tar -xvzf nextion-driver.tgz -C /
   * sudo ./NextionDriver_ConvertConfig /etc/mmdvmhost
-  * service mmdvmhost restart
+  * sudo service mmdvmhost restart
   * exit
 Reboot your hotspot... finished.
 
