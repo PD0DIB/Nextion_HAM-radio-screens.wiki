@@ -30,7 +30,10 @@ _Yes, it is possible (when NextionDriver is running) to start/stop/restart MMDVM
 
 Before you can make use of the **Model 7-Extended Edition Screens**, you have to install this driver on the same SDCard as your MMDVMHost / Pi-Star is. This is how to do exactly that (via Pi-Star):
 
-Goto the Expert Page => SSH Editor and login to your Raspberry (standard: User: pi-star / password: raspberry)
+Goto the Expert Page => SSH Editor and login to your Raspberry (default=):
+
+**User**: pi-star / **password**: raspberry)
+
 Then on the command line, execute the next lines:
   * rpi-rw
   * cd /tmp
