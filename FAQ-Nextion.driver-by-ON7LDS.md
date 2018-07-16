@@ -40,7 +40,8 @@ Then on the command line, execute the next lines:
   * sudo ./NextionDriver_ConvertConfig /etc/mmdvmhost
   * sudo service mmdvmhost restart
   * exit
-Reboot your hotspot... finished.
+
+Best is to reboot your hotspot... finished.
 
 After install the Nextion Driver, check (and correct if needed) in Pi-Star (or your build of MMDVMHost) the next settings.
 Set in the Config Page the **Port** of the Nextion screen to **/dev/ttyNextionDriver** and **ScreenLayout to ON7LDS L3**
