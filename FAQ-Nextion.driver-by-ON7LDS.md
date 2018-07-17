@@ -1,4 +1,4 @@
-**NEXTION DRIVER by ON7LDS**
+### **NEXTION DRIVER by ON7LDS**
 
 To be more flexible programming your Nextion for the MMDVMHost / Pi-Star setup, OM Lieve (ON7LDS) wrote a Nextion Driver.
 
@@ -28,6 +28,8 @@ _The program also has the ability of receiving commands from the Nextion display
 
 _Yes, it is possible (when NextionDriver is running) to start/stop/restart MMDVMHost with buttons on the Nextion display !_
 
+### **HOW TO INSTALL THE NEXTION DRIVER**
+
 Before you can make use of the **Model 7-Extended Edition Screens**, you have to install this driver on the same SDCard as your MMDVMHost / Pi-Star is. This is how to do exactly that (via Pi-Star):
 
 Goto the Expert Page => SSH Editor and login to your Raspberry (default=):
@@ -40,7 +42,7 @@ Then on the command line, execute the next lines:
   * sudo wget http://on7lds.net/files/nextion-driver.tgz
   * sudo service mmdvmhost stop
   * sudo tar -xvzf nextion-driver.tgz -C /
-  * sudo ./NextionDriver_ConvertConfig /etc/mmdvmhost
+  * sudo ./NextionDriver_ConvertConfig /etc/mmdvmhost     _(Do not forget the . at the beginning of this line!)_
   * sudo service mmdvmhost restart
   * exit
 
