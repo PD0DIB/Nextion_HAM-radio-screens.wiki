@@ -1,6 +1,6 @@
 ### **NEXTION DRIVER by ON7LDS**
 
-To be more flexible programming your Nextion for the MMDVMHost / Pi-Star setup, OM Lieve (ON7LDS) wrote a Nextion Driver.
+To be more flexible programming your Nextion for the MMDVMHost / Pi-Star setup, OM Lieven (ON7LDS) wrote a Nextion Driver.
 
 It is **mandatory** for my **Model 7 Extended-Edition** screens; I did not implement all possibilities (yet, work in progress), thought with the written procedure 'how to install' this driver you have all possibilities as are on this page.
 
