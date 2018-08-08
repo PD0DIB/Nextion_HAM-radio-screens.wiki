@@ -49,17 +49,19 @@ Then on the command line, execute the next lines:
 Best is to reboot your hotspot... finished.
 
 After install the Nextion Driver, check (and correct if needed) in Pi-Star (or your build of MMDVMHost) the next settings.
-Set in the Config Page the **Port** of the Nextion screen to **/dev/ttyNextionDriver** and **ScreenLayout to ON7LDS L3**
+
+Set in the Config Page the **Port** of the Nextion screen to **/dev/ttyNextionDriver** (if using a USB-to-TTL adapter) or **/dev/ttyAMA0** (if connected to the GPIO-pins at the Raspberry) and **ScreenLayout** to ON7LDS L3**
+
 You will notice that in the MMDVMHost beyond the Nextion part of that page, there are some additions regarding this Nextion Interface:
 
 Goto the Expert Page => MMDVMHost Editor (or mmdvmhost.ini file) to the Nextion part
-  * check/set in the Nextion part, the driver at /dev/ttyNextionDriver
-  * check/set in the NextionDriver part
-    + Port: /dev/ttyUSB0
+  * check/set in the **Nextion** part, the driver at **/dev/ttyNextionDriver** (USB adapter) or **/dev/ttyAMA0** (connected to GPIO-RPi)
+  * check/set in the **NextionDriver** part
+    + Port: **/dev/ttyUSB0** (for **USB adapter**) or **/dev/ttyAMA0** (connected to the **GPIO pins** of RPi)****
     + LogLevel: 2
     + DataFilesPath: /usr/local/etc
     + GroupsFile: groups.txt
-    + DMRidFile: strppied.csv
+    + DMRidFile: stripped.csv
 
 Reboot your hotspot.
 
