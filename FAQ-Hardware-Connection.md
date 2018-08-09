@@ -9,7 +9,7 @@ Included with your Nextion screen you find the connection cable for the screen. 
 **USB-to-TTL adapter**
 
 You can use a USB-to-TTL adapter (they are cheap: 1 to 2 US$) to connect the Nextion device to your Raspberry or Computer.
-Be sure its supporting UART / CH340(G) for a proper working.
+Be sure its supporting USART / CH340(G) for a proper working.
 
 **WARNING**
 
