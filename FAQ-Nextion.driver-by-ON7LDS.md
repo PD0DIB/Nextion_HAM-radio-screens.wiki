@@ -2,7 +2,7 @@
 
 To be more flexible programming your Nextion for the MMDVMHost / Pi-Star setup, OM Lieven (ON7LDS) wrote a Nextion Driver.
 
-It is **mandatory** for my **Model 7 Extended-Edition** screens; I did not implement all possibilities (yet, work in progress), thought with the written procedure 'how to install' this driver you have all possibilities as are on this page.
+It is **mandatory** for my **Model 8** screens; I did not implement all possibilities (yet, work in progress), thought with the written procedure 'how to install' this driver you have all possibilities as are on this page.
 
 **REMARK: this driver works only if you connect your Nextion screen via an USB-to_TTL adaptor or GPIO pins of the Raspberry. It wil not work if you connect the Nextion via the modem/duplex board!**
 
@@ -30,7 +30,7 @@ _Yes, it is possible (when NextionDriver is running) to start/stop/restart MMDVM
 
 ### **HOW TO INSTALL THE NEXTION DRIVER**
 
-Before you can make use of the **Model 7-Extended Edition Screens**, you have to install this driver on the same SDCard as your MMDVMHost / Pi-Star is. This is how to do exactly that (via Pi-Star):
+Before you can make use of the **Model Screens**, you have to install this driver on the same SDCard as your MMDVMHost (.ini file) / Pi-Star is. This is how to do exactly that (via Pi-Star):
 
 Goto the Expert Page => SSH Editor and login to your Raspberry (default=):
 
