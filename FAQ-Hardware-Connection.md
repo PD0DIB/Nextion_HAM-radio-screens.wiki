@@ -4,7 +4,7 @@ Included with your Nextion screen you find the connection cable for the screen. 
 * Connect the TX (Yellow) lead to the RX on your device (Raspberry, USBtoTTL adapter or Modem board)
 * Connect the RX (Blue) lead to the TX on your device
 * Connect the GND (Black) lead to the GND of your device
-* Connect the 5V (Red) lead to the 5V of your device (minimal voltage should be 5V for a proper working)
+* Connect the 5V (Red) lead to the 5V of your device (minimum voltage should be 5V for a proper working)
 
 **USB-to-TTL adapter**
 
