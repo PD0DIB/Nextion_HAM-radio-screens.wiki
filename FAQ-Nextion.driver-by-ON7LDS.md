@@ -34,7 +34,9 @@ Before you can make use of the **Model Screens**, you have to install this drive
 
 Goto the Expert Page => SSH Editor and login to your Raspberry (default=):
 
-**User**: pi-star / **password**: raspberry)
+**User**: pi-star
+
+**password**: raspberry
 
 Then on the command line, execute the next lines:
   * rpi-rw
