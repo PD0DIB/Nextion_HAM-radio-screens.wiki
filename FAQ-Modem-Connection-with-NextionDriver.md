@@ -54,7 +54,7 @@ then we go to the /tmp directory
 
 there we download the tgz with the necessery files in it.
 
-==> pi-star@pi-star(rw):**tmp$ wget http://on7lds.net/files/nextion-driver.tgz**
+==> pi-star@pi-star(rw):tmp$ **wget http://on7lds.net/files/nextion-driver.tgz**
  
 
 stop mmdvmhost
