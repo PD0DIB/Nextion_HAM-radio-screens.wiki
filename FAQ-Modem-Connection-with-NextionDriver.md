@@ -1,6 +1,6 @@
 ## **NextionDriver for Modem connection**
 
-**`[The first part IS A TEMPORARILY WORK ARROUND, should be changed in on or two weeks] `**
+**`[The first part IS A TEMPORARILY WORK ARROUND, should be changed in one or two weeks] `**
 
 **[PART 1]**
 
