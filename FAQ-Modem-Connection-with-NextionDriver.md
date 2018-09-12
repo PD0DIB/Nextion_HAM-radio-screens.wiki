@@ -13,7 +13,7 @@ Login with your credentials (default User= pi-star  password=raspberry)
 
 Make read/write with:  ==> **rpi-rw**
 
-change dir to /etc with:  ==> **cd ..**  again:  ==> **cd ..**  and remove the existing file mdvmhost.old with:  ==> **sudo rm mmdvmhost.old**
+change dir to /etc with:  ==> **cd ..**  again:  ==> **cd ..**, the go to ==> **cd etc** and remove the existing file mdvmhost.old with:  ==> **sudo rm mmdvmhost.old**
 
 You have to **proceed** with a **new image or changed image** with the next part:
 
