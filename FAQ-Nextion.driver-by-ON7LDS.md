@@ -4,8 +4,6 @@ To be more flexible programming your Nextion for the MMDVMHost / Pi-Star setup, 
 
 It is **mandatory** for my **Model 8** screens; I did not implement all possibilities (yet, work in progress), thought with the written procedure 'how to install' this driver you have all possibilities as are on this page.
 
-**REMARK: this driver works only if you connect your Nextion screen via an USB-to_TTL adaptor or GPIO pins of the Raspberry. It wil not work if you connect the Nextion via the modem/duplex board!**
-
 **The following text is written by ON7LDS** (at the end of this text, there is a "how-to-install" part):
 
 _The purpose of this program is to provide additional control for Nextion display layouts other than the MMDVMHost supplied layouts. It does this by sitting between MMDVMHost and the Nextion Display. This program takes the commands, sent by MMDVMHost and translates, changes, adds or removes these commands._
@@ -30,38 +28,46 @@ _Yes, it is possible (when NextionDriver is running) to start/stop/restart MMDVM
 
 ### **HOW TO INSTALL THE NEXTION DRIVER**
 
-Before you can make use of the **Model Screens**, you have to install this driver on the same SDCard as your MMDVMHost (.ini file) / Pi-Star is. This is how to do exactly that (via Pi-Star):
+log in to your Pi-Star with SSH
 
-Goto the Expert Page => SSH Editor and login to your Raspberry (default=):
+Then:
+**cd /tmp**
 
-**User**: pi-star
+get the software
 
-**password**: raspberry
+**git clone https://github.com/on7lds/NextionDriverInstaller.git**
 
-Then on the command line, execute the next lines:
-  * rpi-rw
-  * cd /tmp
-  * sudo wget http://on7lds.net/files/nextion-driver.tgz
-  * sudo service mmdvmhost stop
-  * sudo tar -xvzf nextion-driver.tgz -C /
-  * sudo ./NextionDriver_ConvertConfig /etc/mmdvmhost     _(Do not forget the . at the beginning of this line!)_
-  * sudo service mmdvmhost restart
-  * exit
+go !
 
-Best is to reboot your hotspot... finished.
+**sudo NextionDriverInstaller/install.sh**
 
-After install the Nextion Driver, check (and correct if needed) in Pi-Star (or your build of MMDVMHost) the next settings.
+# Checking the installing (on Pi-Star)
 
-Set in the Config Page the **Port** of the Nextion screen to **/dev/ttyNextionDriver** (if using a USB-to-TTL adapter) or **/dev/ttyAMA0** (if connected to the GPIO-pins at the Raspberry) and **ScreenLayout** to ON7LDS L3**
+log in to your Pi-Star with SSH
+
+go to the /tmp directory
+
+**cd /tmp**
+
+get the software
+
+**git clone https://github.com/on7lds/NextionDriverInstaller.git**
+
+NOTE: if you get an error that the destionation path exists, you already downloaded the software. The just ho to the next step.
+
+go !
+
+**sudo NextionDriverInstaller/check_installation.sh**
 
 You will notice that in the MMDVMHost beyond the Nextion part of that page, there are some additions regarding this Nextion Interface:
 
+# Check your software settings in Pi-Star:
 Goto the Expert Page => MMDVMHost Editor (or mmdvmhost.ini file) to the Nextion part
   * check/set in the **Nextion** part, the driver at **/dev/ttyNextionDriver** (USB adapter) or **/dev/ttyAMA0** (connected to GPIO-RPi)
   * check/set in the **NextionDriver** part
     + Port: **/dev/ttyUSB0** (for **USB adapter**) or **/dev/ttyAMA0** (connected to the **GPIO pins** of RPi)****
     + LogLevel: 2
-    + DataFilesPath: /usr/local/etc
+    + DataFilesPath: /usr/local/etc/
     + GroupsFile: groups.txt
     + DMRidFile: stripped.csv
 
